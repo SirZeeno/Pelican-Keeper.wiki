@@ -1,1 +1,33 @@
-Bot Config Page!
+# Default Config
+
+```
+{
+  "InternalIpStructure": "192.168.*.*",
+  "MessageFormat": "Consolidated",
+  "MessageSorting": "Name",
+  "MessageSortingDirection": "Ascending",
+  "IgnoreOfflineServers": false,
+  "ServersToIgnore": ["UUIDS HERE"],
+  
+  "JoinableIpDisplay": true,
+  "PlayerCountDisplay": true,
+  
+  "AutomaticShutdown": true,
+  "ServersToAutoShutdown": ["UUIDS HERE"],
+  "EmptyServerTimeout": "00:01:00",
+  "AllowUserServerStartup": true,
+  "AllowServerStartup": ["UUIDS HERE"],
+  
+  "ContinuesMarkdownRead": true,
+  "ContinuesServerToMonitorRead": true,
+  "MarkdownUpdateInterval": 30,
+  "ServerUpdateInterval": 10,
+  
+  "LimitServerCount": false,
+  "MaxServerCount": 10,
+  "ServersToDisplay": ["UUIDS HERE"],
+  
+  "Debug": true,
+  "DryRun": false
+}
+```
