@@ -72,7 +72,7 @@
 > Whether to exclude offline servers from messages.
 
 ### Servers to Ignore
-> A list of UUIDs of Servers that should not appear in the messages.
+> A list of UUIDs of Servers that should not appear in the messages. An empty list means none of the servers are ignored.
 
 ## 🌐 Server Information Display
 
@@ -88,7 +88,7 @@
 > Enables automatic shutdown of idle servers.
 
 ### Servers to Auto Shutdown
-> A list of UUIDs that are eligible for automatic shutdown. An empty list means all servers are eligible.
+> A list of UUIDs that are eligible for automatic shutdown. An empty list means all servers that the bot can read the player count on are eligible.
 
 ### Empty Server Timeout
 > Time threshold (e.g., Days:Hours:Minutes) before shutting down an empty server.
