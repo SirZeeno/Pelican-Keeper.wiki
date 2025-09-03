@@ -58,7 +58,7 @@ Since all the games provide a different response when asked the player count, al
 
 If you want to help integrate your favorite games into this list of automatically supported games. Open an Issue with the Game name, Protocol used, and Server response for 0, 1, and 2 Players in the game, and I'll take a look at it and implement it as soon as possible. Though anything using A2S should generally already be supported, Rcon and Pelican API responses are the biggest issue.
 
-## Games Supported (More Coming)
+## Games Supported (That I tested) (More Coming)
 * Ark SA
 * Ark SE
 * Palworld
