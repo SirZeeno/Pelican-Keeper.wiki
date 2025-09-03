@@ -12,25 +12,25 @@
 ```
 
 ### Client Token
-> Your Pelican Server Client API Key, which you can acquire in your Pelican profile, under the API Keys tab. ("/profile?tab=-api-keys-tab")<br>
+> Your Pelican Server Client API Key, which you can acquire in your Pelican profile, under the API Keys tab. ("/profile?tab=-api-keys-tab")<br><br>
 > String
 
 ### Server Token
-> Your Pelican Server API Key, which you can acquire in your Admin Panel under the API Keys tab. ("/admin/api-keys")<br>
+> Your Pelican Server API Key, which you can acquire in your Admin Panel under the API Keys tab. ("/admin/api-keys")<br><br>
 > String
 
 ### Server URL
-> Your Basic Server URL, like "https://panel.YourDomain.com".<br>
+> Your Basic Server URL, like "https://panel.YourDomain.com".<br><br>
 > String
 
 ### Bot Token
-> The Bot Token you get from creating your Discord bot.<br>
+> The Bot Token you get from creating your Discord bot.<br><br>
 > String
 
 ### Channel ID
-> The Channel ID you want the bot to post in.<br>
+> The Channel ID you want the bot to post in.<br><br>
 > Int
 
 ### External Server IP
-> The outside IP of your server (Depending on your setup, it's the IP that other players connect to the games as well)<br>
+> The outside IP of your server (Depending on your setup, it's the IP that other players connect to the games as well)<br><br>
 > String
