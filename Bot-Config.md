@@ -7,19 +7,25 @@
   "MessageSorting": "Name",
   "MessageSortingDirection": "Ascending",
   "IgnoreOfflineServers": false,
+  "IgnoreInternalServers": false,
   "ServersToIgnore": ["UUIDS HERE"],
   
   "JoinableIpDisplay": true,
   "PlayerCountDisplay": true,
+  "ServersToMonitor": ["UUIDS HERE"],
   
   "AutomaticShutdown": true,
   "ServersToAutoShutdown": ["UUIDS HERE"],
   "EmptyServerTimeout": "00:01:00",
   "AllowUserServerStartup": true,
   "AllowServerStartup": ["UUIDS HERE"],
+  "UsersAllowedToStartServers": ["USERID HERE"],
+  "AllowUserServerStopping": true,
+  "AllowServerStopping": ["UUIDS HERE"],
+  "UsersAllowedToStopServers": ["USERID HERE"],
   
   "ContinuesMarkdownRead": true,
-  "ContinuesServerToMonitorRead": true,
+  "ContinuesGamesToMonitorRead": true,
   "MarkdownUpdateInterval": 30,
   "ServerUpdateInterval": 10,
   
@@ -71,6 +77,9 @@
 ### Ignore Offline Servers
 > Whether to exclude offline servers from messages.
 
+### Ignore Internal Servers
+> Whether to exclude internal servers from messages.
+
 ### Servers to Ignore
 > A list of UUIDs of Servers that should not appear in the messages. An empty list means none of the servers are ignored.
 
@@ -81,6 +90,9 @@
 
 ### Player Count Display
 > Shows the current and maximum player counts when enabled. Requires adding the servers to the ServersToMonitor JSON with the required information.
+
+### Servers To Monitor
+> A List of UUIDs of servers you want to monitor the player count on.
 
 ## 📴 Automatic Shutdown
 
@@ -100,6 +112,20 @@
 
 ### Allow Server Startup
 > Restricts which servers (by UUID) users can start. An empty list means all servers are eligible.
+
+### Users Allowed To Start Servers
+> Restricts which Users (by UID) can start servers. An empty list means all users are eligible.
+
+## 🛑 User-Controlled Server Startup
+
+### Allow User Server Stopping
+> Allows users to stop servers via the bot.
+
+### Allow Server Stopping
+> Restricts which servers (by UUID) users can stop. An empty list means all servers are eligible.
+
+### Users Allowed To Stop Servers
+> Restricts which Users (by UID) can stop servers. An empty list means all users are eligible.
 
 ## 🔄 Continuous Monitoring
 
