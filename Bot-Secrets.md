@@ -6,7 +6,7 @@
   "ServerToken": "YOUR_SERVER_TOEKN",
   "ServerUrl": "YOUR_BASIC_SERVER_URL",
   "BotToken": "YOUR_DISCORD_BOT_TOKEN",
-  "ChannelId": THE_CHANNELID_YOU_WANT_THE_BOT_TO_POST_IN,
+  "ChannelIds": [THE_CHANNELID_YOU_WANT_THE_BOT_TO_POST_IN],
   "ExternalServerIP": "YOUR_EXTERNAL_SERVER_IP"
 }
 ```
@@ -27,8 +27,8 @@
 > The Bot Token you get from creating your Discord bot.<br><br>
 > String
 
-### Channel ID
-> The Channel ID you want the bot to post in.<br><br>
+### Channel IDs
+> List of Channel IDs you want the bot to post in.<br><br>
 > Int
 
 ### External Server IP
