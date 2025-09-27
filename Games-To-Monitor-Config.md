@@ -3,15 +3,16 @@
 ```
 public class GamesToMonitor
 {
-    public string Uuid { get; set; }
-    public CommandExecutionMethod Protocol { get; set; }
-    public string? RconPortVariable { get; set; }
-    public int? RconPort { get; set; }
-    public string? RconPasswordVariable { get; set; }
-    public string? Command { get; set; }
-    public string? QueryPortVariable { get; set; }
-    public string? MaxPlayerVariable { get; set; }
-    public string? PlayerCountExtractRegex { get; set; }
+     public string Game { get; init; } = null!;
+     public CommandExecutionMethod Protocol { get; init; }
+     public string? RconPortVariable { get; set; }
+     public string? RconPasswordVariable { get; set; }
+     public string? RconPassword { get; set; }
+     public string? Command { get; set; }
+     public string? QueryPortVariable { get; set; }
+     public string? MaxPlayerVariable { get; set; }
+     public string? MaxPlayer { get; set; }
+     public string? PlayerCountExtractRegex { get; set; }
 }
 ```
 
@@ -35,23 +36,30 @@ This is an example of an ARK: Survival Evolved server. Since you chose the A2S p
     "Protocol": "RCON",
     "RconPortVariable": "RCON_PORT",
     "RconPasswordVariable": "ARK_ADMIN_PASSWORD",
-    "MaxPlayerVariable": "MAX_PLAYERS",
     "Command": "ListPlayers"
 }
 ```
 
-This is another example, but this time with an ARK: Survival Ascended server (It doesn't use Steam, so no A2S is possible). Since this is using RCON as the protocol, you will need to give it a bit more information because this will rely on the in-game commands to be able to tell the current player count. You still have your typical Game and Protocol variables, but now you have the Rcon port, Rcon Password, Max Player, and Command variables to worry about. Finally, you will need to specify what command the bot can use to get the player count of the server, which varies from game to game (not every game will have one).
+This is another example, but this time with an ARK: Survival Ascended server (It doesn't use Steam, so no A2S is possible). Since this is using RCON as the protocol, you will need to provide it with a bit more information, as it relies on in-game commands to determine the current player count. You still have your typical Game and Protocol variables, but now you have the Rcon port, Rcon Password, and Command variables to worry about. Finally, you will need to specify what command the bot can use to get the player count of the server, which varies from game to game (not every game will have one).
 
-## Pelican API
+## Java Minecraft
 ```
 {
-    "Game": "Minecraft",
-    "Protocol": "PelicanApi",
-    "Command": "YOUR_PLAYER_COUNT_COMMAND"
+    "Game": "Forge Minecraft",
+    "Protocol": "MinecraftJava",
+    "QueryPortVariable": "SERVER_PORT"
+}
+```
+## Bedrock Minecraft
+```
+{
+    "Game": "Purpur-Geyser-Floodgate",
+    "Protocol": "MinecraftBedrock",
+    "QueryPortVariable": "SERVER_PORT"
 }
 ```
 
-Finally, This is the Pelican API. It works similarly to the Steam query, but instead, it will send a command directly through the Pelican console. This is only applicable in a small number of games, one of them being Minecraft, because the console in the panel isn't an actual console for the game. But like Rcon, you have to supply the command that will return the player count.
+Here we have Java Minecraft, which has its own communication protocol. To simplify the process for every user hosting a Minecraft server, I have adopted both Java and Bedrock Minecraft communication protocols. These are similar to A2S, in which they only require the Game Name, Protocol, and Query port. Since the query is universal, no matter what modification of Minecraft you play, you don't need to provide more information than that.
 
 ## Side Note!
 Since all the games provide a different response when asked the player count, all of these protocols can take advantage of the PlayerCountExtractRegex variable, where you supply a regex that will extract the current player count from the response the server provides. I plan to extract the player count without having to provide that in the future, but that requires a lot of testing and installing every type of game available on Pelican to test the responses from the server when 0,1, and 2 players are on the server. All of which would take quite a bit of time to test because I don't own all of those games, and I am doing this in my spare time.<br><br>
@@ -63,3 +71,6 @@ If you want to help integrate your favorite games into this list of automaticall
 * Ark SE
 * Palworld
 * 7 Days To Die
+* Forge Minecraft
+* NeoForge
+* Purpur-Geyser-Floodgate
