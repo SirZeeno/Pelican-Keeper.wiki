@@ -59,7 +59,7 @@ This is another example, but this time with an ARK: Survival Ascended server (It
 }
 ```
 
-Here we have Java Minecraft, which has its own communication protocol. To simplify the process for every user hosting a Minecraft server, I have adopted both Java and Bedrock Minecraft communication protocols. These are similar to A2S, in which they only require the Game Name, Protocol, and Query port. Since the query is universal, no matter what modification of Minecraft you play, you don't need to provide more information than that.
+Here we have Java and Bedrock Minecraft, which have their own communication protocol. To simplify the process for every user hosting a Minecraft server, I have adopted both Java and Bedrock Minecraft communication protocols. These are similar to A2S, in which they only require the Game Name, Protocol, and Query port. Since the query is universal, no matter what modification of Minecraft you play, you don't need to provide more information than that.
 
 ## Side Note!
 Since all the games provide a different response when asked the player count, all of these protocols can take advantage of the PlayerCountExtractRegex variable, where you supply a regex that will extract the current player count from the response the server provides. I plan to extract the player count without having to provide that in the future, but that requires a lot of testing and installing every type of game available on Pelican to test the responses from the server when 0,1, and 2 players are on the server. All of which would take quite a bit of time to test because I don't own all of those games, and I am doing this in my spare time.<br><br>
