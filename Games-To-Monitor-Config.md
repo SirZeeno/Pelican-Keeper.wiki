@@ -74,3 +74,4 @@ If you want to help integrate your favorite games into this list of automaticall
 * Forge Minecraft
 * NeoForge
 * Purpur-Geyser-Floodgate
+* Valheim (None Cross-Platform)
