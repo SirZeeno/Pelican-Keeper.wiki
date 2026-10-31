@@ -48,6 +48,6 @@ Set up game-specific monitoring to retrieve and display player counts and other 
 
 ## 🛠️ Found a bug?
 
-Visit the [Issues Page](https://github.com/SirZeeno/Pelican-Keeper/issues) to report issues that you found.
+Visit the [Issues Page](https://github.com/SirZeeno/Pelican-Keeper/issues) to report any issues that you found.
 
 **Happy hosting! 🦤**
